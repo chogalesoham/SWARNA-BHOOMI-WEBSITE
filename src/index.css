@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+    --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+
+    --color-brand-gold: #D9A300;
+    --color-brand-gold-dark: #B8860B;
+    --color-brand-green: #2E7D32;
+    --color-brand-green-light: #4CAF50;
+    --color-brand-dark: #1E293B;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    @apply antialiased text-brand-dark selection:bg-brand-gold selection:text-white bg-gray-50;
+}
+
+@layer utilities {
+    .glassmorphism {
+        @apply bg-white/85 backdrop-blur-xl border border-white/40 shadow-2xl;
+    }
+
+    .glass-dark {
+        @apply bg-brand-dark/95 backdrop-blur-xl border border-white/10 shadow-[0_20px_50px_rgba(0,0,0,0.5)];
+    }
+
+    .text-gradient {
+        @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-gold via-[#e8bc35] to-brand-gold-dark;
+    }
+
+    .text-gradient-green {
+        @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-green to-brand-green-light;
+    }
+}

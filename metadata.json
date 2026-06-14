@@ -1,0 +1,6 @@
+{
+  "name": "Swarna Bhoomi Realty",
+  "description": "Modern luxury real estate website for Swarna Bhoomi Realty",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
